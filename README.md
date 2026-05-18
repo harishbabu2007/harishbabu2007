@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Harish Babu Balaji
 - 👀 I’m interested in software development, exploring new technologies and frontiers
-- 🌱 I’m currently working on learning rust and how to make good cli applications
+- 🌱 I’m currently working on computational biology using ml
 - 💞️ I’m looking to collaborate on apps, websites, games, software projects(any technology), startups, hackatons, basically anything....
 - 📫 I'm into
   - Machine learning, neural networks and deeplearning, Large language models, MLOps
