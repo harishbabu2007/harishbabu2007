@@ -1,10 +1,10 @@
 - 👋 Hi, I’m Harish Babu Balaji
 - 👀 I’m interested in software development, exploring new technologies and frontiers
-- 🌱 I’m currently working on computational biology using ml
+- 🌱 I’m currently interning at IIT Rookee, working on Protein-DNA binding specificity
 - 💞️ I’m looking to collaborate on apps, websites, games, software projects(any technology), startups, hackatons, basically anything....
 - 📫 I'm into
-  - Machine learning, neural networks and deeplearning, Large language models, MLOps
-  - bioinfomatics (rdkit, deepchem)
+  - Machine learning, neural networks and deeplearning, Geometric Deeplearning, Large language models, MLOps
+  - bioinfomatics (rdkit, deepchem, basic modelling and prediction workflows)
   - web, mobile and desktop app development
   - cloud services (GCP)
   - full stack development and microservices
@@ -22,7 +22,7 @@
     - Typescript
     - SQL
 - 🧾 Frameworks and libraries I have worked with
-  - Pytorch, tensorflow, scikit-learn, pandas, numpy, matplotlib, seaborn, huggingface, transformers, wandb, optuna
+  - Pytorch, Pytorch Geometric, tensorflow, scikit-learn, pandas, numpy, matplotlib, seaborn, huggingface, transformers, wandb, optuna
   - deepchem, rdkit for biological data analysis and chemiinfomatics
   - Django, Flask, Fast-Api with SQL/NoSQL databases
   - NEXT.js, React, React Native
@@ -33,7 +33,7 @@
   - Docker
   - Pygame and Kivy for python games and apps
   - Arduino and other embedded systems (like esp32, Raspberry PI) (nothing serious but mostly for fun).
-- 👨‍🎓 i am currently a Second year B.Tech student at IIT Jodhpur
+- 👨‍🎓 Just finished first year, B.Tech student at IIT Jodhpur
 - 🕴 i am 18 years old
 - 🌟 My LinkedIn - [My Profile](https://www.linkedin.com/in/harish-babu-balaji/)
 
