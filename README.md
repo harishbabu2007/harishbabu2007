@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Harish Babu Balaji
 - 👀 I’m interested in software development, exploring new technologies and frontiers
-- 🌱 I’m currently making LLMs talk
+- 🌱 I’m currently an SDE intern at a startup called 3BillionPairs
 - 💞️ I’m looking to collaborate on apps, websites, games, software projects(any technology), startups, hackatons, basically anything....
 - 📫 I'm into
   - Machine learning, neural networks and deeplearning, Geometric Deeplearning, Large language models, MLOps
