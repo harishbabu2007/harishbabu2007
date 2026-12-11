@@ -31,8 +31,8 @@
   - Docker
   - Pygame and Kivy for python games and apps
   - Arduino and other embedded systems (like esp32, Raspberry PI) (nothing serious but mostly for fun).
-- 👨‍🎓 Just finished first year, B.Tech student at IIT Jodhpur
-- 🕴 i am 18 years old
+- 👨‍🎓 2nd yr B.Tech CSE student at IIT Jodhpur
+- 🕴 i am 19 years old
 - 🌟 My LinkedIn - [My Profile](https://www.linkedin.com/in/harish-babu-balaji/)
 
 <!---
