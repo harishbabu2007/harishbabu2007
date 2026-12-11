@@ -11,13 +11,11 @@
   - system design and high level design of application
   - game development and computer graphics
   - hardware and electronics
-  - low level dev (geeking with operating systems and basic embedded systems)
+  - low level dev (just geeking around and having fun)
 - ⚙️ Programming Languages i am comfortable to work with
-    - Python
+    - Python, Go
     - C/C++
     - C#
-    - Assembly and linkers (to some basic level)
-    - Java
     - HTML, CSS, Javascript
     - Typescript
     - SQL
